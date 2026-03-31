@@ -1,0 +1,10 @@
+name = "accio-openai-gateway"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+# 敏感项请用：`wrangler secret put ACCIO_SECRET`
+# 可选：`wrangler secret put OPENAI_API_KEY`
+#
+# 非敏感覆盖可写在下方 [vars]（或 Dashboard Variables）：
+# [vars]
+# ACCIO_GATEWAY_URL = "https://..."
